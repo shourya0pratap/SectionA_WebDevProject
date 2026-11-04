@@ -1,6 +1,6 @@
 const gameModel = require("../model/gameModel");
 
-const getAllGames = async (req, res) => {
+const getAllGames = async (_, res) => {
   try {
     const games = await gameModel.getAll();
     res.status(200).json({ success: true, count: games.length, data: games });

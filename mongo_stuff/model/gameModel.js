@@ -1,4 +1,4 @@
-const Game = require("../Game");
+const Game = require("./Game");
 
 const getAll = async () => {
   return await Game.find();

@@ -25,7 +25,7 @@ connectDB();
 app.use("/api/games", gameRoutes);
 
 // Root Endpoint
-app.get("/", (req, res) => {
+app.get("/", (_, res) => {
   res.send("College Game API is up and running!");
 });
 
